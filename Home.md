@@ -12,3 +12,14 @@ Rice W 7.1 62 1 0 1 0.5 1 0
 Peas 5.4 85 1 0.5 1 1 1 1
 
  
+{| class="wikitable"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
