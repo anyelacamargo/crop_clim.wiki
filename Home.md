@@ -1,7 +1,7 @@
 # This study will look into feasibility of growing a number of protein-rich crops in England, from 2021 to 2050 and based on climate variability and other variables that will make the cultivation of a given crops feasible or difficult. 
 The crops that we are going to assess are:
 
-P % LAA Supply Nutritional Env Protein Taste and score value impact functionality appearance Allergies
+
 
 Soya 36.5 100 1 1 1 1 1 0.5
 Oats 16.9 72 1 1 0.5 0.5 1 1
@@ -12,7 +12,6 @@ Rice W 7.1 62 1 0 1 0.5 1 0
 Peas 5.4 85 1 0.5 1 1 1 1
 
  
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|   | P %  |LAA  |Supply   |Nutritional   |Env   | Protein  |Taste   | Allergies |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+|  |   |  |   |  |   |  |   |  | 
