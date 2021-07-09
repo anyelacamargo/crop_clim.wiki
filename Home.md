@@ -29,7 +29,7 @@ Protein concentration (P %), Limiting Amino Acid (LAA) score. Other functional a
 TODOs
 
 | taks | % development| who|
-|------|--------|
+|------|--------|-----|
 |Create folder for each crop |  | |
 | source weather data| | |
 | write simulation code | | |
