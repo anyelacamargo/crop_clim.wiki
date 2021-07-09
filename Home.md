@@ -28,8 +28,9 @@ Protein concentration (P %), Limiting Amino Acid (LAA) score. Other functional a
 ***
 ### TODOs
 
-| taks | % development| who|
-|------|--------|-----|
-|Create folder for each crop |10%  |ARV/AVCR |
-| source weather data| 0% |AVCR |
-| write simulation code |1% |AVCR/ARV |
+| taks | % development| who|Notes |
+|------|--------|-----|---|
+|Create folder for each crop |10%  |ARV/AVCR |one folder has been created|
+| source weather data| 0% |AVCR | looking for data|
+| write simulation code |1% |AVCR/ARV | simulate_dummy.R already but needs to be extended|
+| write report |0% |AVCR/ARV | nothing written|
