@@ -16,3 +16,20 @@ The crops that we are going to assess are:
 
 Protein concentration (P %), Limiting Amino Acid (LAA) score. Other functional and environmental scores
 (1 Highly favourable, 0.5 Somewhat favourable, 0 Not favourable)
+
+
+***
+
+* The folder _input_maize_ which is an example of how to confif files for a given crop. 
+* The file _simulate_dummy_ runs the simulation for a particular crop
+* The FAO pdf has all the setting for each crop we are going to analyse
+
+
+***
+TODOs
+
+| taks | % achieve |
+|------|--------|
+|Create folder for each crop |  |
+| source weather data| |
+| write simulation code | |
