@@ -13,10 +13,15 @@ Peas 5.4 85 1 0.5 1 1 1 1
 
  
 {| class="wikitable"
-|+ Caption text
-
-! Header text
-! Header text
-! Header text
+|+ The table's caption
+! Column header 1
+! Column header 2
+! Column header 3
 |-
+! Row header 1
+| Cell 2 || Cell 3
+|-
+! Row header A
+| Cell B
+| Cell C
 |}
