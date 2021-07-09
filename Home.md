@@ -14,3 +14,5 @@ The crops that we are going to assess are:
 |Rice W |7.1| 62| 1| 0| 1| 0.5| 1| 0|
 |Peas |5.4| 85| 1| 0.5| 1| 1| 1| 1|
 
+Protein concentration (P %), Limiting Amino Acid (LAA) score. Other functional and environmental scores
+(1 Highly favourable, 0.5 Somewhat favourable, 0 Not favourable)
